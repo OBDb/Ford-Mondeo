@@ -4,8 +4,8 @@ test_cases:
     MONDEO_APP1_V: 0.75098
   response: '7E8056209140301'
 - expected_values:
-    MONDEO_APP1_V: 1.85938
-  response: '7E8056209140770'
-- expected_values:
     MONDEO_APP1_V: 1.99121
   response: 7E80562091407F7
+- expected_values:
+    MONDEO_APP1_V: 2.31836
+  response: '7E8056209140946'
