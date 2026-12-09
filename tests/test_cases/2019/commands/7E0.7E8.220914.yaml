@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220914
+test_cases:
+- expected_values:
+    MONDEO_APP1_V: 0.75098
+  response: '7E8056209140301'
+- expected_values:
+    MONDEO_APP1_V: 1.85938
+  response: '7E8056209140770'
+- expected_values:
+    MONDEO_APP1_V: 1.99121
+  response: 7E80562091407F7
