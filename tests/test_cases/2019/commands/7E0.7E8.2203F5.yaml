@@ -4,5 +4,5 @@ test_cases:
     MONDEO_EXH_GAS_T_2: 100
   response: 7E8046203F514
 - expected_values:
-    MONDEO_EXH_GAS_T_2: 655
-  response: 7E8046203F583
+    MONDEO_EXH_GAS_T_2: 660
+  response: 7E8046203F584
