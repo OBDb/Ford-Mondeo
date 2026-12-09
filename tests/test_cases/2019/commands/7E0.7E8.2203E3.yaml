@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2203E3
+test_cases:
+- expected_values:
+    MONDEO_PF_DIFF_P_FEEDBACK_V: 0.92326
+  response: 7E8056203E303B1
+- expected_values:
+    MONDEO_PF_DIFF_P_FEEDBACK_V: 0.99947
+  response: 7E8056203E303FF
+- expected_values:
+    MONDEO_PF_DIFF_P_FEEDBACK_V: 1.00045
+  response: 7E8056203E30400
+- expected_values:
+    MONDEO_PF_DIFF_P_FEEDBACK_V: 2.79813
+  response: 7E8056203E30B30

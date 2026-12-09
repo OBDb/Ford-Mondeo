@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221E1B
+test_cases:
+- expected_values:
+    MONDEO_ACT_OUTPUT_SHFT_SPD: 0
+  response: 7E805621E1B0000
+- expected_values:
+    MONDEO_ACT_OUTPUT_SHFT_SPD: 895.5
+  response: 7E805621E1B0DFE
+- expected_values:
+    MONDEO_ACT_OUTPUT_SHFT_SPD: 3552.5
+  response: 7E805621E1B3782
