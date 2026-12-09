@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     MONDEO_EXT_TEMP: 4
   response: 7E80462DD052C
+- expected_values:
+    MONDEO_EXT_TEMP: 5
+  response: 7E80462DD052D
