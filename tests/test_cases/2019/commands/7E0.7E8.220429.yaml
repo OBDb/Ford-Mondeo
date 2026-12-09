@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.220429
 test_cases:
 - expected_values:
+    MONDEO_FUEL_T_7E0: 4.96875
+  response: 7E805620429013E
+- expected_values:
     MONDEO_FUEL_T_7E0: 7.96875
   response: 7E80562042901FE
-- expected_values:
-    MONDEO_FUEL_T_7E0: 8.96875
-  response: 7E805620429023E
 - expected_values:
     MONDEO_FUEL_T_7E0: 59.96875
   response: 7E8056204290EFE

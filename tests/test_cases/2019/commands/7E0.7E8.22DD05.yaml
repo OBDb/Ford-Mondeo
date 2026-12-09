@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22DD05
+test_cases:
+- expected_values:
+    MONDEO_EXT_TEMP: 2
+  response: 7E80462DD052A
+- expected_values:
+    MONDEO_EXT_TEMP: 3
+  response: 7E80462DD052B
+- expected_values:
+    MONDEO_EXT_TEMP: 4
+  response: 7E80462DD052C

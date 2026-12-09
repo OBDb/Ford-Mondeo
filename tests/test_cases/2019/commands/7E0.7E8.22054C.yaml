@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     MONDEO_DILUTION_OIL_FUEL: 6
   response: 7E80462054C06
+- expected_values:
+    MONDEO_DILUTION_OIL_FUEL: 8
+  response: 7E80462054C08
