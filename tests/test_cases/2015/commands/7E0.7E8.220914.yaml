@@ -10,5 +10,5 @@ test_cases:
     MONDEO_APP1_V: 1.74902
   response: 7E80562091406FF
 - expected_values:
-    MONDEO_APP1_V: 2.37402
-  response: 7E805620914097F
+    MONDEO_APP1_V: 3.68359
+  response: 7E8056209140EBC

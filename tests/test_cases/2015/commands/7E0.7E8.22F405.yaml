@@ -4,5 +4,5 @@ test_cases:
     MONDEO_CYL_HEAD_T_7E0_2: 13
   response: 7E80462F40535
 - expected_values:
-    MONDEO_CYL_HEAD_T_7E0_2: 85
-  response: 7E80462F4057D
+    MONDEO_CYL_HEAD_T_7E0_2: 86
+  response: 7E80462F4057E
