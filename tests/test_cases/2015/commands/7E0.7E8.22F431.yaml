@@ -7,5 +7,5 @@ test_cases:
     MONDEO_DIST_DTC_CLR: 4863
   response: 7E80562F43112FF
 - expected_values:
-    MONDEO_DIST_DTC_CLR: 14618
-  response: 7E80562F431391A
+    MONDEO_DIST_DTC_CLR: 14862
+  response: 7E80562F4313A0E
